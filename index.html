@@ -1,3 +1,4 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Drehwerkstatt</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -473,6 +474,8 @@ h1{font-size:22px}
 .apps{display:flex;gap:4px}
 .app{display:flex;align-items:center;gap:8px;border:1px solid transparent;background:transparent;border-radius:7px;padding:3px 12px 3px 8px;font:700 20px/1 var(--f-disp);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer}
 .app svg{color:currentColor}
+a.app.home{text-decoration:none;padding:3px 8px;align-self:stretch}
+a.app.home svg{width:20px;height:20px}
 .app:hover{color:var(--ink)}
 .app[aria-selected="true"]{color:var(--ink);background:var(--surface);border-color:var(--line);box-shadow:inset 0 -3px 0 var(--accent)}
 .app[aria-selected="true"] svg{color:var(--accent)}
@@ -487,10 +490,13 @@ h1{font-size:22px}
 
 <div id="app">
   <header class="top">
+    <div class="apps">
+    <a class="app home" href="https://svenniew.github.io/" target="_blank" rel="noopener" title="Alle Werkzeuge (neuer Tab)" aria-label="Alle Werkzeuge"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 8 3l5.5 4.5"/><path d="M4 6.5V13h3V9.5h2V13h3V6.5"/></svg></a>
     <nav class="apps" role="tablist" aria-label="Werkstatt wählen">
       <button class="app" role="tab" data-app="dreh" aria-selected="true" data-tip="Zerspanen an der konventionellen Drehmaschine: Halbzeug, Werkzeug und Schnittwerte wählen, Schnittkraft herleiten"><svg width="34" height="26" viewBox="0 0 44 34" aria-hidden="true"><rect x="1" y="6" width="10" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="12" width="22" height="8" fill="currentColor" opacity=".35"/><path d="M33 12h-6v8h6z" fill="currentColor"/><path d="M24 30l4-10 4 10z" fill="currentColor"/><path d="M1 32h42" stroke="currentColor" stroke-width="2"/></svg><span>Drehwerkstatt</span></button>
       <button class="app" role="tab" data-app="fraes" aria-selected="false" data-tip="Fräsen an der Konsolfräsmaschine: Fräser, Zahnvorschub, Eingriff und Schnittkraft"><svg width="30" height="26" viewBox="0 0 40 34" aria-hidden="true"><rect x="12" y="1" width="16" height="9" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17 10h6v8h-6z" fill="currentColor" opacity=".45"/><path d="M18 18h4v7h-4z" fill="currentColor"/><path d="M18.5 19l3 2M18.5 22l3 2" stroke="var(--surface)" stroke-width="1"/><rect x="4" y="25" width="32" height="5" fill="currentColor" opacity=".35"/><path d="M1 32h38" stroke="currentColor" stroke-width="2"/></svg><span>Fräswerkstatt</span></button>
     </nav>
+    </div>
     <div class="plate" id="plate">Leit- und Zugspindeldrehmaschine · Spitzenhöhe 160 mm · P<sub>Motor</sub> 7,5 kW · η 0,8 · n 32–2000 min⁻¹</div>
   </header>
 
